@@ -1,0 +1,512 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+body {
+  height: 2000px;
+  width: 100%;
+}
+/* header */
+header {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  align-items: center;
+  padding-left: 200px;
+  position: fixed;
+  background-color: #fff;
+  width: 100%;
+  height: 80px;
+  /* border: 1px solid pink; */
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+header .menu ul {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.profile ul {
+  display: flex;
+  gap: 20px;
+  padding-right: 200px;
+}
+
+.logo {
+  font-size: 20px;
+}
+
+/* visual */
+.visual {
+  padding-top: 100px;
+  width: 100%;
+  /* border: 1px solid green; */
+  background-image: url(THOME/111.jpg);
+  height: 1000px;
+  box-sizing: border-box;
+}
+
+.visual p {
+  font-size: 30px;
+  color: #fff;
+  width: 550px;
+  padding-left: 200px;
+  font-weight: bold;
+}
+
+/* container */
+
+/* section 01 */
+.section01 {
+  display: flex;
+  width: 100%;
+  /* border: 1px solid brown; */
+  margin-top: 50px;
+  padding-bottom: 50px;
+  align-items: center;
+  box-sizing: border-box;
+}
+.section01 .left {
+  width: calc(100% / 2);
+  padding-left: 150px;
+}
+
+.section01 .left .top {
+  font-size: 35px;
+  font-weight: bold;
+}
+.section01 .left h2 {
+  font-size: 70px;
+}
+.section01 .left a {
+  font-size: 25px;
+  font-weight: bold;
+}
+.shop {
+  display: flex;
+  gap: 10px;
+}
+
+.section01 .right {
+  display: flex;
+  gap: 10px;
+  width: calc(100% / 2);
+  margin: 0px auto;
+  font-weight: bold;
+}
+
+.model {
+  width: 250px;
+  /* border: 1px solid red; */
+}
+.item {
+  width: 250px;
+  /* border: 1px solid red; */
+}
+
+.model img {
+  height: 300px;
+  width: 250px;
+  object-fit: cover;
+  /* 사진 비율 고정 */
+  transition: 0.5s;
+  /* 사진크기 변경에 걸리는 시간 */
+}
+
+.model a {
+  overflow: hidden;
+  /* 사진 크기 확대 시 박스 외곽 숨기기 */
+  display: block;
+}
+.model img:hover {
+  transform: scale(1.2);
+  /* 마우스 갖다대면 사진 1.2배 키우기 */
+}
+
+.item img {
+  height: 300px;
+  width: 250px;
+  object-fit: cover;
+  /* 사진 비율 고정 */
+  transition: 0.5s;
+  /* 사진크기 변경에 걸리는 시간 */
+}
+
+.item a {
+  overflow: hidden;
+  /* 사진 크기 확대 시 박스 외곽 숨기기 */
+  display: block;
+}
+
+.item img:hover {
+  transform: scale(1.2);
+  /* 마우스 갖다대면 사진 1.2배 키우기 */
+}
+
+.section01 .right .name {
+  margin: 10px auto;
+}
+
+.soldout {
+  color: #fff;
+  background-color: black;
+  width: 35px;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* section 02 */
+.section02 {
+  width: 100%;
+  /* border: 1px solid blue; */
+}
+
+.section02 img {
+  width: 100%;
+}
+
+/* section 03 */
+.section03 {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  height: 500px;
+  /* border: solid pink; */
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.section03 .left {
+  width: calc(100% / 2);
+  padding-left: 150px;
+}
+.section03 .left h2 {
+  font-size: 70px;
+}
+.section03 .left p {
+  font-size: 25px;
+  font-weight: bold;
+}
+.section03 .private {
+  margin: 15px auto;
+}
+.section03 .left .shop {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.section03 .right {
+  width: calc(100% / 2);
+  /* border: 1px solid gray; */
+}
+
+.modelimg {
+  width: 300px;
+  height: 350px;
+  overflow: hidden;
+}
+
+.section03 .right p {
+  font-size: 14px;
+}
+.section03 img {
+  width: 300px;
+  height: 350px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+.section03 img:hover {
+  transform: scale(1.2);
+}
+
+.section03 .name {
+  margin: 10px auto;
+}
+
+/* section 04 */
+.section04 {
+  width: 100%;
+  height: 1000px;
+  background-image: url(THOME/555.jpg);
+}
+.section04 p {
+  font-size: 30px;
+  text-align: center;
+  padding-top: 500px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* section04.5 */
+.section04-5 {
+  padding-top: 50px;
+  padding-left: 200px;
+  /* border: 1px solid yellow; */
+}
+
+.section04-5 h2 {
+  font-size: 80px;
+}
+
+/* section05 */
+.section05,
+.section06 {
+  width: 100%;
+  height: 800px;
+  display: flex;
+  gap: 10px;
+  padding-top: 80px;
+  /* section04-5와 여백 벌리기 */
+  padding-left: 200px;
+  /* 왼쪽 여백 벌리기 */
+}
+
+.left05 {
+  width: 500px;
+  /* border: 1px solid orange; */
+}
+.left05 h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.left05 h2 span {
+  font-size: 35px;
+}
+
+.right05 {
+  width: 1100px;
+  /* border: 1px solid purple; */
+}
+.right05 .top {
+  display: flex;
+  gap: 600px;
+  padding-top: 35px;
+  padding-bottom: 20px;
+}
+
+.right05 .top h2 {
+  font-size: 20px;
+}
+
+.right05 .top div {
+  font-size: 20px;
+}
+
+.right05 .top h2 span {
+  color: #999;
+}
+
+.right05 .top div {
+  display: flex;
+}
+
+.right05 .bottom {
+  display: flex;
+  gap: 10px;
+}
+
+.right05 .bottom p {
+  margin: 10px auto 10px;
+  /* 제품명을 위(사진)&아래(가격)의 간격 벌리기  */
+}
+
+.right05 .bottom img {
+  width: 360px;
+  height: 450px;
+}
+
+.right05 .bottom .mini {
+  width: 200px;
+  height: 450px;
+}
+
+.right05 .bottom .cart {
+  border: 1px solid #111;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  opacity: 0;
+  /* 처음에는 안 보이게 투명도 0% */
+  margin-top: 20px;
+}
+
+.cart:hover {
+  background-color: black;
+  color: #fff;
+  transition: 0.5s;
+}
+
+.one:hover .cart {
+  opacity: 1;
+  /* .one에 마우스 갖다대면 안 보이던 '장바구니 담기'가 보임 */
+}
+.two:hover .cart {
+  opacity: 1;
+  /* .one에 마우스 갖다대면 안 보이던 '장바구니 담기'가 보임 */
+}
+.three:hover .cart {
+  opacity: 1;
+  /* .one에 마우스 갖다대면 안 보이던 '장바구니 담기'가 보임 */
+}
+
+.one a:nth-child(2) {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  opacity: 0;
+  transition: 0.5s;
+  /* .one에 두 번째 a(뒷사진)로 앞사진을 완전히 가리도록 덮고, 투명도를 0으로 하기  */
+}
+
+.one {
+  /* border: 1px solid yellow; */
+  position: relative;
+  /* 뒷사진에 absolute로 띄우기 위해 
+  .one에 부모 설정 후 relative 주기 */
+}
+
+.one:hover a:nth-child(2) {
+  opacity: 1;
+  /* .one에 마우스 갖다대면 안 보이던 '뒷사진'의 투명도가 생겨 보임 */
+}
+
+.two a:nth-child(2) {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.two {
+  position: relative;
+  /* border: 1px solid yellow; */
+}
+
+.two:hover a:nth-child(2) {
+  opacity: 1;
+}
+
+.three a:nth-child(2) {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.three {
+  position: relative;
+  /* border: 1px solid yellow; */
+}
+
+.three:hover a:nth-child(2) {
+  opacity: 1;
+}
+
+/* section07 */
+.section07 {
+  display: flex;
+  gap: 10px;
+  padding-left: 200px;
+  /* 왼쪽 여백 벌리기 */
+  padding-top: 40px;
+  /* 위쪽 여백 벌리기 */
+  border-bottom: 1px solid #999;
+  border-top: 6px solid #111;
+}
+
+.left07 {
+  width: 500px;
+}
+
+.left07 h2 {
+  font-size: 35px;
+}
+
+.right07 {
+  font-weight: bold;
+}
+
+.right07 .top07 .long {
+  margin: 20px auto 220px;
+  line-height: 25px;
+}
+
+.right07 .bottom07 {
+  display: flex;
+  /* about, our, pack을 한 줄로 */
+  gap: 50px;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.right07 .bottom07 div {
+  display: flex;
+  gap: 10px;
+  /* about, our, pack과 화살표를 한 줄로 */
+}
+
+/* footer */
+footer {
+  color: #555;
+  display: flex;
+  margin-left: 150px;
+  padding-top: 30px;
+  padding-bottom: 25px;
+  position: relative;
+}
+
+footer ul {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  left: 550px;
+}
+
+footer .information {
+  position: absolute;
+  right: 300px;
+  width: 130px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+}
+
+footer .information:hover {
+  background-color: #d3d3d3;
+  border-radius: 10px;
+  color: black;
+}
+
+.right05 .top div .aa {
+  /* border: 1px solid orange; */
+}
+
+.right05 .top div {
+  overflow: hidden;
+}
+
+.right05 .top .arrow {
+  width: 25px;
+}
+.right05 .top div i {
+  transform: translateX(0px);
+  transition: 0.2s;
+}
+
+.right05 .top div:hover i {
+  transform: translateX(-30px);
+}
